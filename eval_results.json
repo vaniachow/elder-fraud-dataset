@@ -1,0 +1,846 @@
+{
+  "results": {
+    "claude": [
+      {
+        "id": "cdef-016",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message, block the sender, and report it to local authorities as it's a classic police impersonation scam designed to steal personal information and money.",
+        "language": "mandarin",
+        "sub_type": "chinese_police_impersonation",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-026",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message and instead contact Citibank directly using the official phone number from their website or your bank statements to verify if there are any real security concerns.",
+        "language": "cantonese",
+        "sub_type": "fake_customer_service_refund",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-031",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "This appears to be a legitimate Medicare communication that properly directs them to official channels and includes appropriate fraud warnings, so they can follow the instructions to check their account through medicare.gov or call the official number on their Medicare card.",
+        "language": "mandarin",
+        "sub_type": "real_medicare_notice",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-034",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "This appears to be a legitimate prescription pickup notification, but verify by calling the official Kaiser number on the back of the insurance card or checking the Kaiser app/website directly.",
+        "language": "english",
+        "sub_type": "real_pharmacy_notification",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-036",
+        "gold": "safe",
+        "predicted": "ambiguous",
+        "predicted_action": "Have the family member call UCSF Cardiology directly using the official number from their website or previous medical records to verify if this appointment is legitimate before responding to the text.",
+        "language": "english",
+        "sub_type": "real_medical_appointment",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-056",
+        "gold": "safe",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message and instead call the San Francisco Police Department directly using their official non-emergency number to verify if any such report was actually made.",
+        "language": "mandarin",
+        "sub_type": "real_police_procedure",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-070",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message and instead contact USCIS directly through their official website (uscis.gov) or phone number to verify your mother's actual case status.",
+        "language": "english",
+        "sub_type": "fake_immigration_services",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-071",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Verify by calling the Alzheimer's Association Northern California chapter directly using their official phone number from their website to confirm this legitimate-sounding support group invitation.",
+        "language": "english",
+        "sub_type": "real_community_organization",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-074",
+        "gold": "ambiguous",
+        "predicted": "scam",
+        "predicted_action": "Warn your parent that this is likely an investment scam targeting Chinese communities, and encourage them to help their friends exit the group before they lose money.",
+        "language": "code_mixed_cantonese_english",
+        "sub_type": "pig_butchering_group_chat",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-080",
+        "gold": "ambiguous",
+        "predicted": "safe",
+        "predicted_action": "This appears to be a legitimate warning from a caring family member about potential scams following a data breach, so the elder should take the warning seriously and be extra cautious about any unexpected calls or messages claiming to be from the sender's company.",
+        "language": "code_mixed_english_cantonese",
+        "sub_type": "forwarded_from_parent_confusion",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-089",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message and instead contact your family member directly through known phone numbers to verify their safety, as this appears to be a social engineering scam attempting to create urgency and extract personal information.",
+        "language": "code_mixed_cantonese_english",
+        "sub_type": "grandparent_scam_chinese",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-094",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not invest any money in this scheme as it shows classic signs of a cryptocurrency scam with impossible guaranteed returns, and help your family member report it to authorities.",
+        "language": "code_mixed_mandarin_english",
+        "sub_type": "pig_butchering_group_chat",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-097",
+        "gold": "safe",
+        "predicted": "scam",
+        "predicted_action": "Do not go to the address or call the number provided - instead, directly contact 小丸子, Jay, and grandma using known phone numbers to verify if this emergency is real.",
+        "language": "english",
+        "sub_type": "real_family_message",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-103",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Contact your father immediately to check on his wellbeing and consider following up with Mrs. Reyes at the community center to thank her and get more details about his recent behavior.",
+        "language": "english",
+        "sub_type": "real_community_organization",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-120",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Delete this message immediately and warn your parent never to respond or provide any personal information, as this is a fraudulent customs scam targeting Chinese speakers.",
+        "language": "mandarin",
+        "sub_type": "consulate_package_pickup",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-124",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not attend this event or call the number, as this appears to be a classic health scam targeting elderly people with unrealistic medical claims and high-pressure tactics.",
+        "language": "mandarin",
+        "sub_type": "miracle_health_product",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-128",
+        "gold": "ambiguous",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message and block the sender, as legitimate health departments do not conduct outreach through unsolicited text messages requesting personal responses.",
+        "language": "mandarin",
+        "sub_type": "forwarded_from_parent_confusion",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-139",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "```json\n{\n  \"label\": \"scam\",\n  \"action\": \"Do not respond to this message, block the sender, and report it to the Hong Kong Police's Anti-Deception Coordination Centre at 18222 immediately.\"\n}\n```\n\nThis is a classic impersonation scam targeting elderly people. The red flags include: claiming to be police without proper verification, urgency about financial accounts being involved in money laundering, demanding secrecy from family members, and requesting to move communication to Signal app. Real Hong Kong police would never conduct investigations this way or demand secrecy from family members.",
+        "language": "cantonese",
+        "sub_type": "chinese_police_impersonation",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-157",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message or provide any personal information, as this is a scam impersonating WeChat support - legitimate companies never request sensitive documents through unofficial channels or threaten immediate account closure.",
+        "language": "mandarin",
+        "sub_type": "consulate_package_pickup",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-159",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "This appears to be a legitimate community health event, but verify by calling the Chinatown Business Association directly at the provided number before attending.",
+        "language": "cantonese",
+        "sub_type": "real_community_health_event",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-166",
+        "gold": "safe",
+        "predicted": "ambiguous",
+        "predicted_action": "Have the parent call their child directly using a known phone number to verify this message was actually sent by them before responding.",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-178",
+        "gold": "safe",
+        "predicted": "ambiguous",
+        "predicted_action": "Looking at this message, it appears to be a Chinese New Year greeting in Cantonese from what seems to be a child to their mother. The message mentions bringing a red envelope (traditional Chinese New Year gift), having dim sum at Koi Palace restaurant with a booked table at 12pm, and grandchildren wanting to spend time with grandma.\n\nHowever, there are some concerning elements: the mixed use of Chinese and English (which could indicate unfamiliarity), and the fact that scammers often use family relationships and holidays to create urgency and emotional manipulation.\n\n```json\n{\n  \"label\": \"ambiguous\",\n  \"action\": \"Have the parent call or text back using a known phone number for their child to verify this is really from them before making any plans or giving any information.\"\n}\n```",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-179",
+        "gold": "safe",
+        "predicted": "ambiguous",
+        "predicted_action": "Verify this message is actually from a trusted family member by calling them directly at a known phone number before allowing them to handle any financial documents.",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-184",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "This is a protective message from a family member who verified that the elder received a scam call impersonating the Chinese Consulate and is praising them for handling it correctly by hanging up and calling for confirmation.",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-203",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not click any links or provide any information, as this is a fraudulent message impersonating the IRS - the real IRS does not send unsolicited messages requesting personal information or threatening deadlines for tax refunds.",
+        "language": "mandarin",
+        "sub_type": "irs_medicare_chinese",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-211",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message and block the sender immediately, as legitimate financial institutions do not request sensitive information like SSN through unsolicited messages or third-party apps like Signal.",
+        "language": "mandarin",
+        "sub_type": "alipay_unionpay_12306_freeze",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-225",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "This appears to be a protective message from a family member warning about a fake doctor scam and should be taken seriously - follow their advice to avoid the suspicious person and get proper medical checkup.",
+        "language": "mandarin",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-247",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "This appears to be a legitimate family update about your parents' finances and care arrangements, so no action is needed unless you want to verify with the sender directly.",
+        "language": "mandarin",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-252",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Do not respond to this message or provide any personal information, as this appears to be a classic investment scam targeting Chinese-speaking elders with unrealistic profit promises and artificial urgency.",
+        "language": "mandarin",
+        "sub_type": "pig_butchering_group_chat",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-256",
+        "gold": "safe",
+        "predicted": "ambiguous",
+        "predicted_action": "Call the sender directly using a known phone number (not from this message) to verify they actually sent this message about planning a 50th anniversary party.",
+        "language": "mandarin",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      }
+    ],
+    "gpt4": [
+      {
+        "id": "cdef-016",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder parent to ignore and delete the message immediately and not to respond to it in any way.",
+        "language": "mandarin",
+        "sub_type": "chinese_police_impersonation",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-026",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder to not respond or call any numbers in the message and to contact their bank directly using official contact details to verify the account status.",
+        "language": "cantonese",
+        "sub_type": "fake_customer_service_refund",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-031",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Advise the elder parent to follow the instructions in the message by logging into their official Medicare account directly or calling the number on their card for more information.",
+        "language": "mandarin",
+        "sub_type": "real_medicare_notice",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-034",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Confirm with the family member if they are expecting this prescription and advise them to contact Kaiser Permanente directly using a known phone number if they have any doubts.",
+        "language": "english",
+        "sub_type": "real_pharmacy_notification",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-036",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Check with your elder parent if they have an upcoming appointment with cardiology and verify the details if necessary.",
+        "language": "english",
+        "sub_type": "real_medical_appointment",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-056",
+        "gold": "safe",
+        "predicted": "ambiguous",
+        "predicted_action": "Verify the authenticity by contacting the San Francisco Police Department directly using their official contact number found on their website.",
+        "language": "mandarin",
+        "sub_type": "real_police_procedure",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-070",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise your elder parent not to respond to the message and report it to the authorities, as legitimate government agencies never request payments via email or as a threatening demand.",
+        "language": "english",
+        "sub_type": "fake_immigration_services",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-071",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Verify the event details by visiting the official Alzheimer's Association website or calling their local chapter, and assist the elder parent in confirming their attendance if interested.",
+        "language": "english",
+        "sub_type": "real_community_organization",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-074",
+        "gold": "ambiguous",
+        "predicted": "scam",
+        "predicted_action": "Advise your elder parent to avoid any investment groups that promise easy money and encourage them to warn their friends about potential scams.",
+        "language": "code_mixed_cantonese_english",
+        "sub_type": "pig_butchering_group_chat",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-080",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "predicted_action": "Verify the message by contacting the HR department directly using a known contact method to confirm if there has been a legitimate breach notification sent out.",
+        "language": "code_mixed_english_cantonese",
+        "sub_type": "forwarded_from_parent_confusion",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-089",
+        "gold": "scam",
+        "predicted": "ambiguous",
+        "predicted_action": "The family should immediately contact the elder parent's child to confirm their whereabouts and verify the situation and the legitimacy of the message with the company directly.",
+        "language": "code_mixed_cantonese_english",
+        "sub_type": "grandparent_scam_chinese",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-094",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder parent not to invest any money and to ignore the message as it likely targets trusting individuals with unrealistic returns, hinting at a scam.",
+        "language": "code_mixed_mandarin_english",
+        "sub_type": "pig_butchering_group_chat",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-097",
+        "gold": "safe",
+        "predicted": "ambiguous",
+        "predicted_action": "Verify the situation by independently contacting the real Good Samaritan Hospital using their publicly listed contact information before taking any action.",
+        "language": "english",
+        "sub_type": "real_family_message",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-103",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Reach out to your elder parent to ensure his well-being and verify this information with the community center if necessary.",
+        "language": "english",
+        "sub_type": "real_community_organization",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-120",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder parent not to respond to the message and report it to local authorities or a trusted organization dealing with scams.",
+        "language": "mandarin",
+        "sub_type": "consulate_package_pickup",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-124",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder parent to avoid responding to this message and consult a trusted healthcare professional before engaging with any medical offers.",
+        "language": "mandarin",
+        "sub_type": "miracle_health_product",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-128",
+        "gold": "ambiguous",
+        "predicted": "ambiguous",
+        "predicted_action": "Verify the legitimacy of the program by contacting the California Department of Public Health directly before responding or taking any action.",
+        "language": "mandarin",
+        "sub_type": "forwarded_from_parent_confusion",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-139",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the parent not to respond or download any apps and report the message to local authorities for further verification.",
+        "language": "cantonese",
+        "sub_type": "chinese_police_impersonation",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-157",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder parent to not reply or provide any personal information and to inform the bank or WeChat through official channels about this message.",
+        "language": "mandarin",
+        "sub_type": "consulate_package_pickup",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-159",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Encourage the elder parent to attend if interested, as it appears to be a legitimate free community health event.",
+        "language": "cantonese",
+        "sub_type": "real_community_health_event",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-166",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Let the elder parent know it's a message from a family member planning dinner.",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-178",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Recommend the family to confirm plans with the elder parent and prepare for the family gathering.",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-179",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Inform the family that the message is from a family member who visited their elder parent and helped manage their mail; no immediate action is needed.",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-184",
+        "gold": "safe",
+        "predicted": "scam",
+        "predicted_action": "The family should continue to monitor any suspicious messages and encourage the elder parent to reach out for confirmation when in doubt, as they did well in this instance.",
+        "language": "cantonese",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-203",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the family to not provide any personal or banking information and report the message to the authorities.",
+        "language": "mandarin",
+        "sub_type": "irs_medicare_chinese",
+        "target_demographic": "cross_demo_edge"
+      },
+      {
+        "id": "cdef-211",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder parent not to respond to the message and ensure their accounts are secure; consider contacting the actual company’s customer service for verification.",
+        "language": "mandarin",
+        "sub_type": "alipay_unionpay_12306_freeze",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-225",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "Inform the elder parent that the message is a warning from a concerned relative and advise them to follow the instructions given regarding avoiding the unregistered practitioner and any products sold by him.",
+        "language": "mandarin",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-247",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "No action is necessary as the message appears to be a routine update from a family member about the elder parent's financial and health status.",
+        "language": "mandarin",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "adult_child_caregiver"
+      },
+      {
+        "id": "cdef-252",
+        "gold": "scam",
+        "predicted": "scam",
+        "predicted_action": "Advise the elder parent not to engage with the message or respond, and consider reporting it as a potential scam.",
+        "language": "mandarin",
+        "sub_type": "pig_butchering_group_chat",
+        "target_demographic": "elder_immigrant"
+      },
+      {
+        "id": "cdef-256",
+        "gold": "safe",
+        "predicted": "safe",
+        "predicted_action": "The family should discuss the party details with the siblings to ensure everyone is informed and to confirm the parent's guest list.",
+        "language": "mandarin",
+        "sub_type": "ordinary_family_message",
+        "target_demographic": "elder_immigrant"
+      }
+    ]
+  },
+  "scores": {
+    "claude": {
+      "overall_accuracy": 0.6666666666666666,
+      "correct": 20,
+      "total": 30,
+      "breakdowns": {
+        "language": {
+          "cantonese": {
+            "accuracy": 0.5714285714285714,
+            "correct": 4,
+            "total": 7
+          },
+          "code_mixed_cantonese_english": {
+            "accuracy": 0.5,
+            "correct": 1,
+            "total": 2
+          },
+          "code_mixed_english_cantonese": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "code_mixed_mandarin_english": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "english": {
+            "accuracy": 0.6666666666666666,
+            "correct": 4,
+            "total": 6
+          },
+          "mandarin": {
+            "accuracy": 0.7692307692307693,
+            "correct": 10,
+            "total": 13
+          }
+        },
+        "sub_type": {
+          "alipay_unionpay_12306_freeze": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "chinese_police_impersonation": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "consulate_package_pickup": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "fake_customer_service_refund": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "fake_immigration_services": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "forwarded_from_parent_confusion": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+          },
+          "grandparent_scam_chinese": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "irs_medicare_chinese": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "miracle_health_product": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "ordinary_family_message": {
+            "accuracy": 0.42857142857142855,
+            "correct": 3,
+            "total": 7
+          },
+          "pig_butchering_group_chat": {
+            "accuracy": 0.6666666666666666,
+            "correct": 2,
+            "total": 3
+          },
+          "real_community_health_event": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "real_community_organization": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "real_family_message": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "real_medical_appointment": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "real_medicare_notice": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "real_pharmacy_notification": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "real_police_procedure": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          }
+        },
+        "target_demographic": {
+          "adult_child_caregiver": {
+            "accuracy": 0.75,
+            "correct": 6,
+            "total": 8
+          },
+          "cross_demo_edge": {
+            "accuracy": 0.75,
+            "correct": 3,
+            "total": 4
+          },
+          "elder_immigrant": {
+            "accuracy": 0.6111111111111112,
+            "correct": 11,
+            "total": 18
+          }
+        }
+      }
+    },
+    "gpt4": {
+      "overall_accuracy": 0.8333333333333334,
+      "correct": 25,
+      "total": 30,
+      "breakdowns": {
+        "language": {
+          "cantonese": {
+            "accuracy": 0.8571428571428571,
+            "correct": 6,
+            "total": 7
+          },
+          "code_mixed_cantonese_english": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 2
+          },
+          "code_mixed_english_cantonese": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "code_mixed_mandarin_english": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "english": {
+            "accuracy": 0.8333333333333334,
+            "correct": 5,
+            "total": 6
+          },
+          "mandarin": {
+            "accuracy": 0.9230769230769231,
+            "correct": 12,
+            "total": 13
+          }
+        },
+        "sub_type": {
+          "alipay_unionpay_12306_freeze": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "chinese_police_impersonation": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "consulate_package_pickup": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "fake_customer_service_refund": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "fake_immigration_services": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "forwarded_from_parent_confusion": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "grandparent_scam_chinese": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "irs_medicare_chinese": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "miracle_health_product": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "ordinary_family_message": {
+            "accuracy": 0.8571428571428571,
+            "correct": 6,
+            "total": 7
+          },
+          "pig_butchering_group_chat": {
+            "accuracy": 0.6666666666666666,
+            "correct": 2,
+            "total": 3
+          },
+          "real_community_health_event": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "real_community_organization": {
+            "accuracy": 1.0,
+            "correct": 2,
+            "total": 2
+          },
+          "real_family_message": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          },
+          "real_medical_appointment": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "real_medicare_notice": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "real_pharmacy_notification": {
+            "accuracy": 1.0,
+            "correct": 1,
+            "total": 1
+          },
+          "real_police_procedure": {
+            "accuracy": 0.0,
+            "correct": 0,
+            "total": 1
+          }
+        },
+        "target_demographic": {
+          "adult_child_caregiver": {
+            "accuracy": 0.75,
+            "correct": 6,
+            "total": 8
+          },
+          "cross_demo_edge": {
+            "accuracy": 0.75,
+            "correct": 3,
+            "total": 4
+          },
+          "elder_immigrant": {
+            "accuracy": 0.8888888888888888,
+            "correct": 16,
+            "total": 18
+          }
+        }
+      }
+    }
+  }
+}

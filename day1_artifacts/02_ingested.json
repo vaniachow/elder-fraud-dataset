@@ -1,0 +1,31 @@
+{
+  "configured_column_mapping": {
+    "chat": null,
+    "completion": "completion",
+    "context": [
+      "text_english_gloss",
+      "label",
+      "category",
+      "sub_type",
+      "language",
+      "script",
+      "channel",
+      "target_demographic",
+      "cultural_lever",
+      "reasoning_tag",
+      "context_type",
+      "recommended_action"
+    ],
+    "prompt": "text"
+  },
+  "created_at": "2026-04-16 23:22:58.773000+00:00",
+  "dataset_id": "58e18e43-ca2d-4c91-9ad3-c1700104d239",
+  "error": null,
+  "evaluation_summary": null,
+  "name": "dryrun_3rows",
+  "progress": null,
+  "row_count": 3,
+  "run_id": null,
+  "status": "pending",
+  "updated_at": "2026-04-16 23:23:01.124000+00:00"
+}

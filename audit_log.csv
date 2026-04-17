@@ -1,0 +1,9 @@
+audit_at_row,question,finding,action,rows_affected,time_cost_minutes,notes
+15,Q3 contrast pair integrity,"11/13 originals unpaired (85%)",row-edit,0,0,"Pivoted authoring to contrast-heavy; no rows rewritten, just changed writing order for rows 16–35"
+35,Valid values,"5 rows use category=ordinary_family which is not a valid value",row-edit,5,5,"Changed to legitimate_communication on cdef-038 through cdef-042"
+35,Q3 contrast pair integrity,"10/14 originals unpaired (71%)",row-edit,5,30,"Wrote 5 more contrast twins in rows 36–40; brought unpaired down to 1/14 (7%)"
+40,Valid values,"8 rows use script=latin which is not a valid value",defer,8,0,"Fix to romanized before Day 3 — flagged but not yet applied"
+40,Q5 demographic distribution,"95% elder_immigrant / 0% adult_child_caregiver / 0% cross_demo_edge",defer,0,0,"Expected at 40 rows; Day 3 scaling will add ~18 caregiver + ~9 cross_demo rows"
+40,Q4 language distribution,"Cantonese 52% (target 35%); code_mixed 0% (target 11%)",defer,0,0,"Day 3: slow Cantonese, add ~10 code_mixed rows"
+40,Q7 cultural lever distribution,"health_anxiety at 1; fear_of_home_country_authorities at 2",defer,0,0,"Day 3 scaling will address; both are thin but expected at 40 rows"
+40,Metadata operativity,"6/6 columns have operativity proof including target_demographic",pass,0,0,"All columns operational — target_demographic gap closed via cdef-029"

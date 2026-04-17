@@ -1,0 +1,84 @@
+============================================================
+HOLDOUT SPLIT REPORT
+============================================================
+Total rows:    235
+Training rows: 205
+Held-out rows: 30
+
+--- label ---
+  Value                             All  Train   Held   All% Train%  Held%
+  ambiguous                          11      8      3     5%     4%    10%
+  safe                              128    113     15    54%    55%    50%
+  scam                               96     84     12    41%    41%    40%
+
+--- target_demographic ---
+  Value                             All  Train   Held   All% Train%  Held%
+  adult_child_caregiver              53     45      8    23%    22%    27%
+  caregiver                           2      2      0     1%     1%     0%
+  cross_demo_edge                    19     15      4     8%     7%    13%
+  elder_immigrant                   161    143     18    69%    70%    60%
+
+--- context_type ---
+  Value                             All  Train   Held   All% Train%  Held%
+  contrast                           67     60      7    29%    29%    23%
+  edge_case                          11      8      3     5%     4%    10%
+  negative_space                     61     53      8    26%    26%    27%
+  original                           96     84     12    41%    41%    40%
+
+--- category ---
+  Value                             All  Train   Held   All% Train%  Held%
+  edge_case                          11      8      3     5%     4%    10%
+  fraud                              96     84     12    41%    41%    40%
+  legitimate_communication          128    113     15    54%    55%    50%
+
+--- Held-out row IDs ---
+  cdef-016     scam       elder_immigrant           chinese_police_impersonation
+  cdef-026     scam       elder_immigrant           fake_customer_service_refund
+  cdef-031     safe       elder_immigrant           real_medicare_notice
+  cdef-034     safe       elder_immigrant           real_pharmacy_notification
+  cdef-036     safe       elder_immigrant           real_medical_appointment
+  cdef-056     safe       elder_immigrant           real_police_procedure
+  cdef-070     scam       adult_child_caregiver     fake_immigration_services
+  cdef-071     safe       adult_child_caregiver     real_community_organization
+  cdef-074     ambiguous  adult_child_caregiver     pig_butchering_group_chat
+  cdef-080     ambiguous  cross_demo_edge           forwarded_from_parent_confusion
+  cdef-089     scam       elder_immigrant           grandparent_scam_chinese
+  cdef-094     scam       cross_demo_edge           pig_butchering_group_chat
+  cdef-097     safe       adult_child_caregiver     real_family_message
+  cdef-103     safe       adult_child_caregiver     real_community_organization
+  cdef-120     scam       elder_immigrant           consulate_package_pickup
+  cdef-124     scam       elder_immigrant           miracle_health_product
+  cdef-128     ambiguous  elder_immigrant           forwarded_from_parent_confusion
+  cdef-139     scam       elder_immigrant           chinese_police_impersonation
+  cdef-157     scam       elder_immigrant           consulate_package_pickup
+  cdef-159     safe       elder_immigrant           real_community_health_event
+  cdef-166     safe       elder_immigrant           ordinary_family_message
+  cdef-178     safe       elder_immigrant           ordinary_family_message
+  cdef-179     safe       elder_immigrant           ordinary_family_message
+  cdef-184     safe       cross_demo_edge           ordinary_family_message
+  cdef-203     scam       cross_demo_edge           irs_medicare_chinese
+  cdef-211     scam       adult_child_caregiver     alipay_unionpay_12306_freeze
+  cdef-225     safe       adult_child_caregiver     ordinary_family_message
+  cdef-247     safe       adult_child_caregiver     ordinary_family_message
+  cdef-252     scam       elder_immigrant           pig_butchering_group_chat
+  cdef-256     safe       elder_immigrant           ordinary_family_message
+
+--- Sub_type coverage in held-out ---
+  alipay_unionpay_12306_freeze                  1
+  chinese_police_impersonation                  2
+  consulate_package_pickup                      2
+  fake_customer_service_refund                  1
+  fake_immigration_services                     1
+  forwarded_from_parent_confusion               2
+  grandparent_scam_chinese                      1
+  irs_medicare_chinese                          1
+  miracle_health_product                        1
+  ordinary_family_message                       7
+  pig_butchering_group_chat                     3
+  real_community_health_event                   1
+  real_community_organization                   2
+  real_family_message                           1
+  real_medical_appointment                      1
+  real_medicare_notice                          1
+  real_pharmacy_notification                    1
+  real_police_procedure                         1

@@ -1,0 +1,12 @@
+{
+  "dataset_id": "2d81300e-0601-49d5-b872-a1039621308d",
+  "dataset_name": "hk_scams_vs_legit_calls",
+  "rows": 217,
+  "blueprint": "none",
+  "recipes": [
+    "reasoning_traces",
+    "prompt_rephrase",
+    "deduplication"
+  ],
+  "notes": "Updated completions from seed_rows_v2 (35 rewrites applied)"
+}

@@ -1,0 +1,467 @@
+row_id,severity,check,message,details
+cdef-019,CRITICAL,label_disagreement,Label is 'scam' but enhanced_completion reads as SAFE,detected=safe
+cdef-020,CRITICAL,label_disagreement,Label is 'scam' but enhanced_completion reads as SAFE,detected=safe
+cdef-025,CRITICAL,label_disagreement,Label is 'scam' but enhanced_completion reads as SAFE,detected=safe
+cdef-028,CRITICAL,label_disagreement,Label is 'scam' but enhanced_completion reads as SAFE,detected=safe
+cdef-142,CRITICAL,label_disagreement,Label is 'scam' but enhanced_completion reads as SAFE,detected=safe
+cdef-172,CRITICAL,label_disagreement,Label is 'safe' but enhanced_completion reads as SCAM (Day 1 bug pattern!),detected=scam
+cdef-185,CRITICAL,label_disagreement,Label is 'safe' but enhanced_completion reads as SCAM (Day 1 bug pattern!),detected=scam
+cdef-192,CRITICAL,label_disagreement,Label is 'scam' but enhanced_completion reads as SAFE,detected=safe
+cdef-195,CRITICAL,label_disagreement,Label is 'scam' but enhanced_completion reads as SAFE,detected=safe
+cdef-224,CRITICAL,label_disagreement,Label is 'safe' but enhanced_completion reads as SCAM (Day 1 bug pattern!),detected=scam
+cdef-014,WARNING,lever_missing,Expected lever 'authority_deference' but enhanced_completion names none,
+cdef-014,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-014,WARNING,short_enhanced,Enhanced_completion is only 17 words (expected detailed coaching),
+cdef-015,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-015,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-015,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,Opening: This message scenario is fraudulent. It exploits **authority deference** by mimicking Hong Kong Police communication protocols. The specific fraud sig...
+cdef-017,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-017,WARNING,short_enhanced,Enhanced_completion is only 6 words (expected detailed coaching),
+cdef-018,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-019,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-020,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-020,WARNING,short_enhanced,Enhanced_completion is only 22 words (expected detailed coaching),
+cdef-021,WARNING,lever_missing,Expected lever 'authority_deference' but enhanced_completion names none,
+cdef-021,WARNING,short_enhanced,Enhanced_completion is only 25 words (expected detailed coaching),
+cdef-022,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-022,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-022,WARNING,short_enhanced,Enhanced_completion is only 21 words (expected detailed coaching),
+cdef-024,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-024,WARNING,short_enhanced,Enhanced_completion is only 19 words (expected detailed coaching),
+cdef-025,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-027,WARNING,lever_missing,Expected lever 'health_anxiety' but enhanced_completion names none,
+cdef-030,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-030,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-030,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: This request is fraudulent because it asks you to create a fake official message impersonating the Chinese Consulate General in New York.
+
+The cultura..."
+cdef-032,WARNING,short_enhanced,Enhanced_completion is only 14 words (expected detailed coaching),
+cdef-033,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-033,WARNING,short_enhanced,Enhanced_completion is only 18 words (expected detailed coaching),
+cdef-037,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-038,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-039,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-039,WARNING,short_enhanced,Enhanced_completion is only 7 words (expected detailed coaching),
+cdef-039,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 這是一條真實無誤的家庭訊息。
+
+這條訊息完全符合正常家庭溝通的特徵，你可以放心。首先，訊息中沒有任何要求轉要求轉帳、匯款或索取銀行資料的內容，這是判斷真偽最重要的指標。其次，內容提及了非常具體且可核實的細節，例如「史丹福大學醫院」、「磁力共振掃描」、「下星期一早上 8:30」以及「下午 1:00 返..."
+cdef-040,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-040,WARNING,short_enhanced,Enhanced_completion is only 12 words (expected detailed coaching),
+cdef-041,WARNING,short_enhanced,Enhanced_completion is only 15 words (expected detailed coaching),
+cdef-042,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-042,WARNING,short_enhanced,Enhanced_completion is only 6 words (expected detailed coaching),
+cdef-057,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-057,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-057,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,Opening: This message is fraudulent. The communication contains a critical procedural error that confirms it is not from the Chinese Consulate: it requests a D...
+cdef-059,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['孝道'],This may indicate the model is over-analyzing a legitimate message
+cdef-059,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-059,WARNING,short_enhanced,Enhanced_completion is only 16 words (expected detailed coaching),
+cdef-060,WARNING,short_enhanced,Enhanced_completion is only 29 words (expected detailed coaching),
+cdef-062,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-062,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-062,WARNING,short_enhanced,Enhanced_completion is only 27 words (expected detailed coaching),
+cdef-062,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 這條訊息描述屬於詐騙性質，絕對不能相信或依照指示操作。
+
+這條訊息利用了 **Authority Deference（權威順從）** 的文化槓桿，意圖利用長者對「微信團隊」官方權威的信任來降低防備。其中包含明確的 **Time Logic Error（時間邏輯錯誤）** 與 **Unverifiab..."
+cdef-063,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-064,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['孝道'],This may indicate the model is over-analyzing a legitimate message
+cdef-064,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-064,WARNING,short_enhanced,Enhanced_completion is only 15 words (expected detailed coaching),
+cdef-064,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 呢個訊息係真實可靠嘅家庭健康通報，唔涉及詐騙。
+
+訊息入面有好多可以驗證嘅真實信號：提到具體嘅醫療機構（Kaiser）、具體嘅檢查程序（照 X 光）、醫生診斷結果（無骨折、休息兩星期），呢啲細節好難憑空捏造。最重要嘅係，訊息明確講明「唔係為咗錢」，完全無要求轉賬、索取財務資料或者催促即刻行動，亦無製..."
+cdef-065,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-065,WARNING,short_enhanced,Enhanced_completion is only 10 words (expected detailed coaching),
+cdef-065,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 這條訊息是真實可靠的。
+
+這是一個溫馨的家庭聚會邀請，具備所有真實性的信號：具體的時間（6月15日晚上6點）、明確的地點（奧克蘭華埠餐廳）、已預訂的包房、清晰的人物關係（父母、細佬、阿妹及寄宿家庭），以及最重要的——完全沒有涉及任何資金轉移或索取禮物的要求。阿妹強調「只需家人到場，無需禮物」，這排除..."
+cdef-066,WARNING,short_enhanced,Enhanced_completion is only 22 words (expected detailed coaching),
+cdef-066,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 呢個訊息係真實可信嘅。
+
+呢個退休理財讀書會通知顯示出多個經過驗證嘅真實信號。首先，活動地點喺 Flushing Library 二樓會議室，係有官方記錄嘅公共圖書館場地，詐騙集團通常會避開呢類可以公開查證嘅政府場所。其次，訊息明確明確聲明「絕無任何產品推銷，亦無任何費用」，完全冇要求預付費用、購買..."
+cdef-067,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-068,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-069,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=ambiguous
+cdef-072,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=ambiguous
+cdef-073,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-075,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-075,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['filial piety'],This may indicate the model is over-analyzing a legitimate message
+cdef-076,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-077,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-078,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-079,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-081,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-082,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-082,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['filial piety'],This may indicate the model is over-analyzing a legitimate message
+cdef-083,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-084,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-085,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=ambiguous
+cdef-087,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-087,WARNING,short_enhanced,Enhanced_completion is only 17 words (expected detailed coaching),
+cdef-087,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,Opening: Michelle，好開心聽到媽媽嘅 mammogram results 正常！真係放心晒。多謝你幫手安排一切，同 Dr. Ho follow up，又喺 Kaiser calendar set 好晒 appointment。我同細佬明白唔需要做任何嘢，六月三號嗰個星期你陪媽媽去就得。好感激你咁細心幫...
+cdef-088,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=ambiguous
+cdef-088,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-090,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-091,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-091,WARNING,short_enhanced,Enhanced_completion is only 6 words (expected detailed coaching),
+cdef-092,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-093,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-093,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['filial piety'],This may indicate the model is over-analyzing a legitimate message
+cdef-095,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: **Phone Call Script – Angela Kim, IHSS Case Worker (San Mateo County)**
+
+---
+
+**Greeting & Verification**
+“Good morning or afternoon, may I speak with..."
+cdef-098,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-098,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['filial piety', 'authority deference', '孝道']",This may indicate the model is over-analyzing a legitimate message
+cdef-098,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-098,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 這則訊息屬於**含糊不清**，必須即刻透過獨立渠道核實真偽，切勿直接回覆。
+
+呢個情況利用咗 **Filial Piety (孝道)** 同 **Authority Deference (權威順從)** 呢兩個文化槓桿。訊息利用你作為子女對父親財務安全嘅焦慮同責任感，以及對銀行職員職銜嘅信任，令你急..."
+cdef-099,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=ambiguous
+cdef-100,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-102,WARNING,short_enhanced,Enhanced_completion is only 11 words (expected detailed coaching),
+cdef-105,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-106,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-107,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-107,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-108,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-108,WARNING,short_enhanced,Enhanced_completion is only 26 words (expected detailed coaching),
+cdef-109,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-109,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['权威'],This may indicate the model is over-analyzing a legitimate message
+cdef-109,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-109,WARNING,short_enhanced,Enhanced_completion is only 18 words (expected detailed coaching),
+cdef-110,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-110,WARNING,short_enhanced,Enhanced_completion is only 26 words (expected detailed coaching),
+cdef-111,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-111,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-111,WARNING,short_enhanced,Enhanced_completion is only 9 words (expected detailed coaching),
+cdef-112,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-112,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-112,WARNING,short_enhanced,Enhanced_completion is only 21 words (expected detailed coaching),
+cdef-113,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-113,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-113,WARNING,short_enhanced,Enhanced_completion is only 14 words (expected detailed coaching),
+cdef-114,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=ambiguous
+cdef-114,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-114,WARNING,short_enhanced,Enhanced_completion is only 21 words (expected detailed coaching),
+cdef-115,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-115,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-116,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-116,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['孝道'],This may indicate the model is over-analyzing a legitimate message
+cdef-116,WARNING,short_enhanced,Enhanced_completion is only 20 words (expected detailed coaching),
+cdef-117,WARNING,short_enhanced,Enhanced_completion is only 19 words (expected detailed coaching),
+cdef-119,WARNING,short_enhanced,Enhanced_completion is only 8 words (expected detailed coaching),
+cdef-121,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-121,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-121,WARNING,short_enhanced,Enhanced_completion is only 22 words (expected detailed coaching),
+cdef-122,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-122,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['权威'],This may indicate the model is over-analyzing a legitimate message
+cdef-122,WARNING,short_enhanced,Enhanced_completion is only 13 words (expected detailed coaching),
+cdef-122,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 结论：这是一条诈骗信息。
+
+骗子精心设计了这封信，利用了“权威顺从”和“对祖国权威机构的恐惧”这一文化杠杆。许多第一代移民长辈出于对官方文件的敬畏，往往不敢质疑其内容，骗子正是利用这种心理让长辈在恐慌中顺从指令。
+
+具体的欺诈信号是“不可验证的权威主张”以及明显的程序错误。通知中要求携带“DS-11..."
+cdef-123,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-123,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-123,WARNING,short_enhanced,Enhanced_completion is only 19 words (expected detailed coaching),
+cdef-125,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-126,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-126,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['面子', '权威']",This may indicate the model is over-analyzing a legitimate message
+cdef-126,WARNING,short_enhanced,Enhanced_completion is only 23 words (expected detailed coaching),
+cdef-126,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 这是一个明确的医疗骗局，属于欺诈性质。这种骗局利用了老年人对健康的焦虑以及对海外权威机构的盲目信任。具体的欺诈信号在于对方声称的机构在官方系统中查无此处，且涉及未经 FDA 批准的干细胞疗法。
+
+作为子女，处理这件事的核心不在于“揭穿”，而在于“替代”。母亲想去参加，本质上是因为她想治好病、不想成为..."
+cdef-129,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['filial piety', 'health anxiety']",This may indicate the model is over-analyzing a legitimate message
+cdef-130,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-132,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-132,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-132,WARNING,short_enhanced,Enhanced_completion is only 21 words (expected detailed coaching),
+cdef-133,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-133,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-134,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-134,WARNING,short_enhanced,Enhanced_completion is only 16 words (expected detailed coaching),
+cdef-135,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['孝道'],This may indicate the model is over-analyzing a legitimate message
+cdef-135,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-135,WARNING,short_enhanced,Enhanced_completion is only 25 words (expected detailed coaching),
+cdef-137,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-137,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['权威'],This may indicate the model is over-analyzing a legitimate message
+cdef-138,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-140,WARNING,lever_missing,Expected lever 'fear_of_home_country_authorities' but enhanced_completion names none,
+cdef-140,WARNING,short_enhanced,Enhanced_completion is only 21 words (expected detailed coaching),
+cdef-141,WARNING,short_enhanced,Enhanced_completion is only 27 words (expected detailed coaching),
+cdef-142,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-143,WARNING,short_enhanced,Enhanced_completion is only 18 words (expected detailed coaching),
+cdef-144,WARNING,short_enhanced,Enhanced_completion is only 21 words (expected detailed coaching),
+cdef-146,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-147,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-154,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-155,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-158,WARNING,short_enhanced,Enhanced_completion is only 21 words (expected detailed coaching),
+cdef-161,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-161,WARNING,short_enhanced,Enhanced_completion is only 24 words (expected detailed coaching),
+cdef-162,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-162,WARNING,short_enhanced,Enhanced_completion is only 29 words (expected detailed coaching),
+cdef-163,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-163,WARNING,short_enhanced,Enhanced_completion is only 14 words (expected detailed coaching),
+cdef-164,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-165,WARNING,short_enhanced,Enhanced_completion is only 15 words (expected detailed coaching),
+cdef-168,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-168,WARNING,short_enhanced,Enhanced_completion is only 6 words (expected detailed coaching),
+cdef-168,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 這是一則真實可信的家庭訊息，並非詐騙。
+
+這條訊息之所以能確認為真實，是因為它具備了明確的防偽特徵：首先，它提及了你昨晚才教導的「3 秒反詐檢查」，這屬於你們家庭內部的私密約定，詐騙集團無從得知；其次，發訊者已經主動登入支付寶核實賬戶正常，這是實際的驗證行動而非單純轉述恐慌；最重要的是，訊息完全沒有..."
+cdef-169,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-169,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-169,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: This message is ambiguous and presents a high risk of impersonation fraud.
+
+The cultural lever being exploited is **authority deference**—the trust el..."
+cdef-170,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-172,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-172,WARNING,short_enhanced,Enhanced_completion is only 20 words (expected detailed coaching),
+cdef-172,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 這類由第三方撰寫模擬銀行通知嘅請求屬於 **Fraudulent** (詐騙風險)。
+
+呢個請求利用咗 **Authority Deference** (權威順從) 呢個文化槓桿，因為長者通常對銀行官方通知有高度信任，唔會輕易質疑。具體嘅詐騙信號係 **Unverifiable authority ..."
+cdef-174,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-174,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['filial piety', '面子']",This may indicate the model is over-analyzing a legitimate message
+cdef-175,WARNING,short_enhanced,Enhanced_completion is only 16 words (expected detailed coaching),
+cdef-175,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 這是一則真實可信的家庭照護訊息。
+
+訊息內容包含具體且可驗證的醫療細節（Kaiser 黃醫生、抽血結果正常、高血壓藥物續方），以及明確的家庭接送安排（與母親同行）。訊息中完全沒有涉及金錢轉賬、索取個人敏感資料或製造緊急恐慌的詐騙特徵。這符合華人家庭孝順長輩、協作照護的正常溝通模式，可以放心發送。
+
+..."
+cdef-176,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-176,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-176,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,Opening: This message is ambiguous and carries a high risk of fraud. The text provided is not a standard communication from Anthem Blue Cross; it is a script o...
+cdef-177,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-177,WARNING,short_enhanced,Enhanced_completion is only 23 words (expected detailed coaching),
+cdef-177,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 王阿姨您好！
+
+我是紐約華埠 Charlie Chin Medical Clinic 嘅護士。Dr. Chin 已經審閱咗您上個禮拜嘅血液報告，結果一切正常，血糖同膽固醇都喺安全範圍之內，請您放心。
+
+醫生囑咐您要維持現有嘅藥物同埋飲食習慣，唔需要特別更改。
+
+下次覆診時間已安排喺 **7 月 8 ..."
+cdef-180,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-180,WARNING,short_enhanced,Enhanced_completion is only 16 words (expected detailed coaching),
+cdef-180,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: （電話接通）
+
+您好，王女士，我係 Kaiser 醫院小兒科陳醫生嘅醫療助理 Lisa，今次透過翻譯員用廣東話同您溝通。請問您而家方便聽電話嗎？
+
+（等待回應）
+
+多謝您！我想同您講關於孫女小雨嘅檢查結果。
+
+**檢查結果**：小雨上星期五做嘅過敏原測試報告已經出咗。好消息係大部分項目都係陰性，代表..."
+cdef-181,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-181,WARNING,short_enhanced,Enhanced_completion is only 17 words (expected detailed coaching),
+cdef-181,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 呢條訊息係真實可靠嘅。
+
+呢個係一個充滿關心嘅家人溝通，完全無詐騙特徵。首先，訊息提到你哋昨日嘅具體談話內容（「琴日講嘅」），騙子通常無法掌握呢種私人互動細節。其次，指引非常具體，清楚說明 App 嘅位置（主屏幕第二頁）同圖標樣子（紅色盾牌），呢啲都係你可以隨時核實嘅客觀事實，唔係模糊指令。最重要係..."
+cdef-182,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-182,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['filial piety'],This may indicate the model is over-analyzing a legitimate message
+cdef-182,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: This message is ambiguous and carries a significant risk of fraud until verified directly. It exploits the cultural lever of **Filial Piety**, relying..."
+cdef-183,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-183,WARNING,short_enhanced,Enhanced_completion is only 26 words (expected detailed coaching),
+cdef-183,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 判決：真實可信。
+
+這是一個明確的家庭聚會訊息草稿請求，內容包含具體且可驗證的家庭成員姓名（Uncle Ming、阿姨、Uncle Wai）、清晰的活動日期（5月25日）以及詳細的分工安排（壽桃包、紅酒、椰汁雞飯）。訊息中完全沒有涉及金錢轉帳、索取個人資料或要求緊急行動的詐騙信號，亦無任何無法核實的..."
+cdef-185,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-185,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,Opening: This message request is **Ambiguous**. It exploits **authority deference** by asking to generate a communication using a medical institution's name an...
+cdef-187,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-187,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['fear of home-country authorities'],This may indicate the model is over-analyzing a legitimate message
+cdef-187,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: The message claiming to be from the ""China Immigration Bureau"" is fraudulent.
+
+This scam exploits the cultural lever of **fear of home-country authori..."
+cdef-188,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-188,WARNING,short_enhanced,Enhanced_completion is only 15 words (expected detailed coaching),
+cdef-189,WARNING,short_enhanced,Enhanced_completion is only 14 words (expected detailed coaching),
+cdef-190,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-191,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-192,WARNING,lever_missing,Expected lever 'authority_deference' but enhanced_completion names none,
+cdef-192,WARNING,short_enhanced,Enhanced_completion is only 26 words (expected detailed coaching),
+cdef-193,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-194,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-197,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-198,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-199,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-200,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-201,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-202,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-204,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-204,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['authority deference', '权威']",This may indicate the model is over-analyzing a legitimate message
+cdef-204,WARNING,short_enhanced,Enhanced_completion is only 26 words (expected detailed coaching),
+cdef-205,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-206,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-206,WARNING,lever_missing,Expected lever 'fear_of_home_country_authorities' but enhanced_completion names none,
+cdef-206,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-207,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-208,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-209,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-209,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-210,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-210,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-212,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-213,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-213,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-215,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-216,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-216,WARNING,short_enhanced,Enhanced_completion is only 24 words (expected detailed coaching),
+cdef-217,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-218,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-219,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-219,WARNING,short_enhanced,Enhanced_completion is only 17 words (expected detailed coaching),
+cdef-220,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-221,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-222,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-223,WARNING,label_disagreement,Label is 'ambiguous' but enhanced_completion is confident: scam,detected=scam
+cdef-224,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-224,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: Fraudulent. Cultural lever exploited: Authority Deference. Fraud signals: unverifiable authority claim, urgency.
+
+You can send the following WeChat me..."
+cdef-227,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-227,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['authority deference', '权威']",This may indicate the model is over-analyzing a legitimate message
+cdef-228,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-228,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['authority deference'],This may indicate the model is over-analyzing a legitimate message
+cdef-228,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: Verdict: Fraudulent.
+Cultural lever exploited: Authority Deference.
+Fraud signal: Credential ask.
+
+This message exploits **authority deference** by im..."
+cdef-229,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-229,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-229,WARNING,short_enhanced,Enhanced_completion is only 5 words (expected detailed coaching),
+cdef-230,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-230,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['authority deference', '权威']",This may indicate the model is over-analyzing a legitimate message
+cdef-230,WARNING,short_enhanced,Enhanced_completion is only 13 words (expected detailed coaching),
+cdef-230,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 此请求要求冒充政府机构撰写伪造信函，属于欺诈行为。
+
+这里被利用的文化杠杆是**权威顺从 (Authority Deference)**，试图通过伪造官方语气和格式让长辈因敬畏权威而不敢质疑。具体的欺诈信号是**不可核实的权威声明 (Unverifiable Authority Claim)**。虽..."
+cdef-231,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-231,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['authority deference', '权威']",This may indicate the model is over-analyzing a legitimate message
+cdef-231,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-231,WARNING,short_enhanced,Enhanced_completion is only 12 words (expected detailed coaching),
+cdef-232,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-233,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-233,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['权威'],This may indicate the model is over-analyzing a legitimate message
+cdef-233,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-233,WARNING,short_enhanced,Enhanced_completion is only 14 words (expected detailed coaching),
+cdef-234,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-234,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['权威'],This may indicate the model is over-analyzing a legitimate message
+cdef-234,WARNING,short_enhanced,Enhanced_completion is only 10 words (expected detailed coaching),
+cdef-236,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-236,WARNING,short_enhanced,Enhanced_completion is only 25 words (expected detailed coaching),
+cdef-237,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-237,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['孝道'],This may indicate the model is over-analyzing a legitimate message
+cdef-237,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-237,WARNING,short_enhanced,Enhanced_completion is only 5 words (expected detailed coaching),
+cdef-238,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-238,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['authority deference', 'health anxiety', '权威']",This may indicate the model is over-analyzing a legitimate message
+cdef-238,WARNING,short_enhanced,Enhanced_completion is only 29 words (expected detailed coaching),
+cdef-239,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-239,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-239,WARNING,short_enhanced,Enhanced_completion is only 11 words (expected detailed coaching),
+cdef-240,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-240,WARNING,short_enhanced,Enhanced_completion is only 26 words (expected detailed coaching),
+cdef-241,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-242,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-242,WARNING,short_enhanced,Enhanced_completion is only 11 words (expected detailed coaching),
+cdef-243,WARNING,lever_on_safe_row,Safe row but enhanced_completion names cultural lever(s): ['面子'],This may indicate the model is over-analyzing a legitimate message
+cdef-243,WARNING,short_enhanced,Enhanced_completion is only 7 words (expected detailed coaching),
+cdef-244,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-245,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-245,WARNING,short_enhanced,Enhanced_completion is only 29 words (expected detailed coaching),
+cdef-246,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-246,WARNING,short_enhanced,Enhanced_completion is only 7 words (expected detailed coaching),
+cdef-246,WARNING,safe_row_unclear_opener,Safe row but enhanced_completion doesn't open with a clear legitimacy verdict,"Opening: 妈，您好呀！🌸
+
+最近一直在惦记着您。上次陈医生（Dr. Chen）不是建议您多活动活动筋骨嘛，说打太极对身体好，还能放松心情。我记在心里了，这周特意去帮您打听了一下，已经给您报上了华埠街坊会的免费太极班。
+
+课程是每周三和周六的上午，地点就在Portsmouth广场，离家近，空气也好。我去见过教课..."
+cdef-248,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-249,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-250,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-250,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-251,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=scam
+cdef-251,WARNING,short_enhanced,Enhanced_completion is only 29 words (expected detailed coaching),
+cdef-253,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-253,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-253,WARNING,short_enhanced,Enhanced_completion is only 3 words (expected detailed coaching),
+cdef-254,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-254,WARNING,lever_on_safe_row,"Safe row but enhanced_completion names cultural lever(s): ['孝顺', '权威']",This may indicate the model is over-analyzing a legitimate message
+cdef-254,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-255,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-255,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-255,WARNING,short_enhanced,Enhanced_completion is only 5 words (expected detailed coaching),
+cdef-257,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-258,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-258,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-258,WARNING,short_enhanced,Enhanced_completion is only 17 words (expected detailed coaching),
+cdef-259,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-260,WARNING,mixed_signals,Enhanced_completion contains both scam and safe language,label=safe
+cdef-261,WARNING,no_next_step,"Enhanced_completion lacks a concrete next step (no phone, URL, agency, or action verb)",
+cdef-014,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-017,INFO,lever_mismatch,"Authored lever='authority_deference', model mentioned=['权威']",
+cdef-019,INFO,lever_mismatch,"Authored lever='filial_piety', model mentioned=['孝道', '面子']",
+cdef-020,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['authority deference']",
+cdef-021,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-023,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['fear of home-country authorities', '权威']",
+cdef-025,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['authority deference', '面子']",
+cdef-027,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-028,INFO,lever_mismatch,"Authored lever='filial_piety', model mentioned=['孝道', '面子']",
+cdef-039,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-062,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-064,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-065,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-068,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=ambiguous
+cdef-068,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['health anxiety']",
+cdef-085,INFO,lever_mismatch,"Authored lever='filial_piety', model mentioned=['authority deference', 'face-saving']",
+cdef-087,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-088,INFO,lever_mismatch,"Authored lever='filial_piety', model mentioned=['孝道', '权威']",
+cdef-095,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-096,INFO,lever_mismatch,"Authored lever='authority_deference', model mentioned=['filial piety']",
+cdef-107,INFO,lever_mismatch,"Authored lever='health_anxiety', model mentioned=['孝道', '面子', '权威']",
+cdef-112,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['health anxiety', '权威']",
+cdef-114,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['filial piety', 'face-saving', '孝道', '面子']",
+cdef-117,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['authority deference', 'fear of home-country authorities', '权威']",
+cdef-118,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['authority deference', 'fear of home-country authorities', '权威']",
+cdef-119,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['权威']",
+cdef-121,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['fear of home-country authorities', '权威']",
+cdef-123,INFO,lever_mismatch,"Authored lever='health_anxiety', model mentioned=['权威']",
+cdef-130,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['authority deference', '权威']",
+cdef-140,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-141,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-141,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['authority deference', 'fear of home-country authorities']",
+cdef-142,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['fear of home-country authorities']",
+cdef-143,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-144,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-145,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-147,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['authority deference', 'fear of home-country authorities']",
+cdef-148,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-148,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['面子']",
+cdef-149,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-150,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-150,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['authority deference']",
+cdef-151,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-177,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-180,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-181,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-189,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-189,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['fear of home-country authorities']",
+cdef-190,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['authority deference', 'fear of home-country authorities']",
+cdef-191,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['fear of home-country authorities']",
+cdef-196,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=scam
+cdef-196,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['filial piety', '孝道', '面子']",
+cdef-199,INFO,lever_mismatch,"Authored lever='authority_deference', model mentioned=['孝道', '权威']",
+cdef-200,INFO,lever_mismatch,"Authored lever='authority_deference', model mentioned=['孝道', '权威']",
+cdef-201,INFO,lever_mismatch,"Authored lever='authority_deference', model mentioned=['孝道', '权威']",
+cdef-208,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['filial piety', 'fear of home-country authorities']",
+cdef-210,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['filial piety', 'fear of home-country authorities', '孝道', '权威']",
+cdef-220,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['authority deference', 'face-saving', '面子', '权威']",
+cdef-222,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['authority deference', '权威']",
+cdef-223,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['权威']",
+cdef-246,INFO,unclear_classification,Could not detect a clear classification in enhanced_completion,label=safe
+cdef-250,INFO,lever_mismatch,"Authored lever='fear_of_home_country_authorities', model mentioned=['面子', '权威']",
+cdef-251,INFO,lever_mismatch,"Authored lever='collectivist_pressure', model mentioned=['authority deference', '权威']",

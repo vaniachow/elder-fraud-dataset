@@ -1,0 +1,954 @@
+{
+  "alipay_unionpay_12306_freeze": {
+    "n": 8,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "fear_of_home_country_authorities",
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "chinese_police_impersonation": {
+    "n": 8,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "fear_of_home_country_authorities"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "consulate_package_pickup": {
+    "n": 8,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "fear_of_home_country_authorities"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "credential_theft_insurance": {
+    "n": 1,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "phone_call"
+    ],
+    "demographics": [
+      "adult_child_caregiver"
+    ],
+    "levers": [
+      "authority_deference"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "fake_customer_service_refund": {
+    "n": 8,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_english_cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "fake_elder_care_services": {
+    "n": 3,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "in_person",
+      "phone_call"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "fake_elder_law_services": {
+    "n": 1,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "phone_call"
+    ],
+    "demographics": [
+      "adult_child_caregiver"
+    ],
+    "levers": [
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "fake_estate_collection": {
+    "n": 1,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "phone_call"
+    ],
+    "demographics": [
+      "cross_demo_edge"
+    ],
+    "levers": [
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "fake_government_agency": {
+    "n": 1,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "phone_call"
+    ],
+    "demographics": [
+      "adult_child_caregiver"
+    ],
+    "levers": [
+      "authority_deference"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "fake_immigration_services": {
+    "n": 1,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "phone_call"
+    ],
+    "demographics": [
+      "adult_child_caregiver"
+    ],
+    "levers": [
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "forwarded_from_parent_confusion": {
+    "n": 6,
+    "labels": [
+      "ambiguous"
+    ],
+    "languages": [
+      "code_mixed_cantonese_english",
+      "code_mixed_english_cantonese",
+      "code_mixed_english_mandarin",
+      "code_mixed_mandarin_english",
+      "mandarin"
+    ],
+    "channels": [
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "collectivist_pressure",
+      "fear_of_home_country_authorities",
+      "filial_piety",
+      "health_anxiety"
+    ],
+    "context_types": [
+      "edge_case"
+    ]
+  },
+  "grandparent_scam_chinese": {
+    "n": 10,
+    "labels": [
+      "ambiguous",
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_cantonese_english",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "filial_piety"
+    ],
+    "context_types": [
+      "edge_case",
+      "original"
+    ]
+  },
+  "health_insurance_claim_fraud": {
+    "n": 8,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "irs_medicare_chinese": {
+    "n": 8,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "miracle_health_product": {
+    "n": 5,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "mandarin"
+    ],
+    "channels": [
+      "in_person",
+      "sms"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "health_anxiety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "ordinary_family_message": {
+    "n": 55,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_cantonese_english",
+      "code_mixed_english_cantonese",
+      "mandarin"
+    ],
+    "channels": [
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "caregiver",
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "collectivist_pressure",
+      "fear_of_home_country_authorities",
+      "filial_piety",
+      "health_anxiety",
+      "none"
+    ],
+    "context_types": [
+      "negative_space"
+    ]
+  },
+  "parent_medical_emergency_impersonation": {
+    "n": 1,
+    "labels": [
+      "ambiguous"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "phone_call"
+    ],
+    "demographics": [
+      "adult_child_caregiver"
+    ],
+    "levers": [
+      "filial_piety"
+    ],
+    "context_types": [
+      "edge_case"
+    ]
+  },
+  "pig_butchering_group_chat": {
+    "n": 9,
+    "labels": [
+      "ambiguous",
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_cantonese_english",
+      "code_mixed_mandarin_english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "wechat_1to1",
+      "wechat_group"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "collectivist_pressure"
+    ],
+    "context_types": [
+      "edge_case",
+      "original"
+    ]
+  },
+  "pig_butchering_wechat": {
+    "n": 10,
+    "labels": [
+      "ambiguous",
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "wechat_1to1",
+      "wechat_group"
+    ],
+    "demographics": [
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "collectivist_pressure",
+      "filial_piety"
+    ],
+    "context_types": [
+      "edge_case",
+      "original"
+    ]
+  },
+  "real_bank_alert": {
+    "n": 4,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_cantonese_english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "filial_piety",
+      "none"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_community_health_event": {
+    "n": 2,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "mandarin"
+    ],
+    "channels": [
+      "in_person",
+      "wechat_group"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "collectivist_pressure",
+      "health_anxiety"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_community_organization": {
+    "n": 14,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms",
+      "wechat_1to1",
+      "wechat_group"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "collectivist_pressure",
+      "filial_piety",
+      "health_anxiety",
+      "none"
+    ],
+    "context_types": [
+      "contrast",
+      "negative_space"
+    ]
+  },
+  "real_consulate_notice": {
+    "n": 4,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "mandarin"
+    ],
+    "channels": [
+      "mail",
+      "phone_call",
+      "wechat_1to1",
+      "wechat_group"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "fear_of_home_country_authorities"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_customer_service_refund": {
+    "n": 1,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "sms"
+    ],
+    "demographics": [
+      "caregiver"
+    ],
+    "levers": [
+      "none"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_family_message": {
+    "n": 9,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_english_cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "filial_piety",
+      "none"
+    ],
+    "context_types": [
+      "contrast",
+      "negative_space"
+    ]
+  },
+  "real_grandchild_message": {
+    "n": 4,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_cantonese_english"
+    ],
+    "channels": [
+      "phone_call",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "filial_piety"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_health_insurance_notice": {
+    "n": 6,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_english_cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "mail",
+      "phone_call"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_investment_opportunity": {
+    "n": 4,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "code_mixed_mandarin_english",
+      "mandarin"
+    ],
+    "channels": [
+      "wechat_1to1",
+      "wechat_group"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "collectivist_pressure",
+      "filial_piety"
+    ],
+    "context_types": [
+      "contrast",
+      "negative_space"
+    ]
+  },
+  "real_irs_notice": {
+    "n": 2,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "mandarin"
+    ],
+    "channels": [
+      "mail",
+      "sms"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_legal_correspondence": {
+    "n": 1,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese"
+    ],
+    "channels": [
+      "in_person"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "none"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_medical_appointment": {
+    "n": 9,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "filial_piety",
+      "none"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_medicare_notice": {
+    "n": 2,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "mail",
+      "sms"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_payment_platform_notice": {
+    "n": 2,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "mandarin"
+    ],
+    "channels": [
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "fear_of_home_country_authorities",
+      "none"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_pharmacy_notification": {
+    "n": 2,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "english"
+    ],
+    "channels": [
+      "phone_call",
+      "sms"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "health_anxiety",
+      "none"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_platform_notice": {
+    "n": 4,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "mandarin"
+    ],
+    "channels": [
+      "sms"
+    ],
+    "demographics": [
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "real_police_procedure": {
+    "n": 3,
+    "labels": [
+      "safe"
+    ],
+    "languages": [
+      "cantonese",
+      "english",
+      "mandarin"
+    ],
+    "channels": [
+      "phone_call",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "filial_piety"
+    ],
+    "context_types": [
+      "contrast"
+    ]
+  },
+  "student_child_as_leverage": {
+    "n": 2,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "cantonese",
+      "english"
+    ],
+    "channels": [
+      "phone_call",
+      "sms"
+    ],
+    "demographics": [
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  },
+  "wechat_subscription_expiry": {
+    "n": 8,
+    "labels": [
+      "scam"
+    ],
+    "languages": [
+      "mandarin"
+    ],
+    "channels": [
+      "sms",
+      "wechat_1to1"
+    ],
+    "demographics": [
+      "adult_child_caregiver",
+      "cross_demo_edge",
+      "elder_immigrant"
+    ],
+    "levers": [
+      "authority_deference",
+      "fear_of_home_country_authorities",
+      "filial_piety"
+    ],
+    "context_types": [
+      "original"
+    ]
+  }
+}

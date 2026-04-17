@@ -1,0 +1,39 @@
+{
+  "configured_column_mapping": {
+    "chat": null,
+    "completion": "completion",
+    "context": [
+      "label",
+      "category",
+      "sub_type",
+      "language",
+      "script",
+      "channel",
+      "target_demographic",
+      "cultural_lever",
+      "reasoning_tag",
+      "context_type"
+    ],
+    "prompt": "text"
+  },
+  "created_at": "2026-04-17 03:14:39.468000+00:00",
+  "dataset_id": "b7d720c0-fde2-4f0b-ad25-f2db46bfd4ae",
+  "error": null,
+  "evaluation_summary": {
+    "grade_after": "B",
+    "grade_before": "B",
+    "improvement_percent": 21.4,
+    "score_after": 8.5,
+    "score_before": 7.0
+  },
+  "name": "zh_cantonese_scam_detection",
+  "progress": {
+    "percent": null,
+    "processed_rows": 203,
+    "total_rows": 203
+  },
+  "row_count": 203,
+  "run_id": "dataset-b7d720c0-fde2-4f0b-ad25-f2db46bfd4ae-1776395695700",
+  "status": "succeeded",
+  "updated_at": "2026-04-17 03:36:10.059000+00:00"
+}

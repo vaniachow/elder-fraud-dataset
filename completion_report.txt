@@ -1,0 +1,66 @@
+======================================================================
+COMPLETION QUALITY REPORT
+======================================================================
+Total rows:     205
+Composite avg:  6.4
+Composite med:  6.4
+Min:            2.7
+Max:            9.6
+
+--- Score distribution ---
+  0-2 (critical)          2  ##
+  3-4 (poor)             33  #################################
+  5-6 (adequate)         92  ############################################################################################
+  7-8 (good)             73  #########################################################################
+  9-10 (excellent)        5  #####
+
+--- Dimension averages ---
+  length          8.4
+  specificity     4.8
+  structure       4.9
+  alignment       8.9
+  action          5.4
+
+--- Worst 20 completions (fix these first) ---
+  ID            Comp  Len  Spec  Str  Algn  Act Label      Type            Notes
+  ------------ ----- ---- ----- ---- ----- ---- ---------- --------------- ----------------------------------------
+  cdef-253       2.7    3     2    2     2    5 safe       negative_space  specificity: no specific details
+  cdef-228       2.9    5     2    2     2    3 safe       negative_space  specificity: no specific details
+  cdef-257       3.5    3     2    2     7    5 safe       negative_space  specificity: no specific details
+  cdef-232       3.7    5     2    2     7    3 safe       contrast        specificity: no specific details
+  cdef-165       3.8    7     2    4     2    3 safe       negative_space  specificity: no specific details
+  cdef-260       3.8    5     2    5     2    5 safe       negative_space  specificity: no specific details
+  cdef-188       4.0    5     2    4     7    3 safe       negative_space  specificity: no specific details
+  cdef-229       4.0    5     2    2     7    5 safe       negative_space  specificity: no specific details
+  cdef-258       4.0    5     2    4     5    5 safe       negative_space  specificity: no specific details
+  cdef-164       4.1    9     2    3     2    3 safe       negative_space  specificity: no specific details
+  cdef-172       4.1    5     2    2    10    3 safe       contrast        specificity: no specific details
+  cdef-236       4.1    7     2    4     2    5 safe       negative_space  specificity: no specific details
+  cdef-163       4.2    7     2    4     5    3 safe       negative_space  specificity: no specific details
+  cdef-239       4.2    7     2    2     5    5 safe       negative_space  specificity: no specific details
+  cdef-255       4.2    5     2    3     7    5 safe       negative_space  specificity: no specific details
+  cdef-174       4.3    5     2    3    10    3 safe       contrast        specificity: no specific details
+  cdef-183       4.3    5     2    4     7    5 safe       negative_space  specificity: no specific details
+  cdef-040       4.4    7     5    2     2    5 safe       negative_space  structure: 2 sentences; 1 paragraph(s)
+  cdef-177       4.4    5     2    2    10    5 safe       contrast        specificity: no specific details
+  cdef-238       4.4    5     5    2     7    3 safe       negative_space  structure: 2 sentences; 1 paragraph(s)
+
+--- Average composite by label ---
+  scam         7.6  (n=84)
+  safe         5.5  (n=113)
+  ambiguous    7.7  (n=8)
+
+--- Average composite by context_type ---
+  original           7.6  (n=84)
+  contrast           5.9  (n=60)
+  negative_space     5.0  (n=53)
+  edge_case          7.7  (n=8)
+
+--- Recommendations ---
+  CRITICAL: 2 completions score below 3 — these are likely the min=1 outliers
+  dragging your platform completion_quality from median 9 down to mean 8.37.
+  Rewrite these 2 completions and your score should jump significantly.
+  POOR: 33 completions score 3-4. Rewriting these after critical fixes
+  would further tighten your std dev (currently 2.70).
+
+======================================================================
